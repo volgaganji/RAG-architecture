@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Streamlit: Run app (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "${workspaceFolder}\\src\\run_streamlit_app.py",
+        "--",
+        "--run_streamlit"
+      ],
+      "cwd": "${workspaceFolder}\\src",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "STREAMLIT_SERVER_HEADLESS": "1"
+      }
+    },
+    {
+      "name": "Script: Run rag_pipeline directly (eval)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\src\\rag_pipeline.py",
+      "args": [
+        "--corpus_folder",
+        "${workspaceFolder}\\data"
+      ],
+      "cwd": "${workspaceFolder}\\src",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

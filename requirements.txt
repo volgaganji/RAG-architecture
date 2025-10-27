@@ -1,0 +1,9 @@
+sentence-transformers
+faiss
+transformers
+torch
+streamlit
+beautifulsoup4
+nltk
+scikit-learn
+pandas
